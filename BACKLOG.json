@@ -1,0 +1,65 @@
+{
+  "status": "planning",
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Full source and license audit",
+      "status": "pending"
+    },
+    {
+      "id": 2,
+      "title": "Pin dependency revisions and SBOM",
+      "status": "pending"
+    },
+    {
+      "id": 3,
+      "title": "Read-only mock adapters",
+      "status": "pending"
+    },
+    {
+      "id": 4,
+      "title": "Windows device inventory and Storage Spaces mapping",
+      "status": "pending"
+    },
+    {
+      "id": 5,
+      "title": "SMART normalization",
+      "status": "pending"
+    },
+    {
+      "id": 6,
+      "title": "Scheduler and safety gates",
+      "status": "pending"
+    },
+    {
+      "id": 7,
+      "title": "SQLite history",
+      "status": "pending"
+    },
+    {
+      "id": 8,
+      "title": "PySide6 GUI and localization",
+      "status": "pending"
+    },
+    {
+      "id": 9,
+      "title": "Optional Scrutiny integration",
+      "status": "pending"
+    },
+    {
+      "id": 10,
+      "title": "Swiss Backup status feasibility",
+      "status": "pending"
+    },
+    {
+      "id": 11,
+      "title": "Installer and rollback",
+      "status": "pending"
+    },
+    {
+      "id": 12,
+      "title": "Windows lab acceptance",
+      "status": "pending"
+    }
+  ]
+}
