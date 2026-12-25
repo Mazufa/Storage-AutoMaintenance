@@ -1,0 +1,3 @@
+# License review
+
+Original project GPL-3.0 proposed. smartmontools README states GPL v2; DiskScan LGPL 2.1; openSeaChest MPL 2.0. DiskMaster and Scrutiny license texts still need verification. Keep executables separate and preserve notices, corresponding source obligations and component licenses. Do not copy or link code until exact SPDX terms, exceptions, dependencies and distribution obligations are reviewed. Pin audited revisions and produce SBOM before release.
