@@ -1,0 +1,3 @@
+# Development instructions
+
+Work only in feature branches and PRs; never modify or merge main without owner approval. Read docs and BACKLOG.json. Inspect source and licenses before integration. Keep third-party components separate. Implement read-only diagnostics and safe scheduling; no destructive disk operations. Use synthetic fixtures first. Report actual tests, failures and limitations. Never claim untested functionality production-ready. No private device identifiers in public repo.
