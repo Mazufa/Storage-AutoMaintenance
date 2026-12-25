@@ -1,0 +1,3 @@
+# Safety policy
+
+Default and unattended operations are read-only with respect to user data. No raw writes, erasure, firmware updates, partition changes or pool mutations. No destructive repair integration. Device identity ambiguity blocks jobs. Active pool members receive telemetry only until compatibility is demonstrated. Suspected failing drives are excluded from stress tests; backup and professional recovery take priority. Never publish personal serials, paths, credentials or backup contents. Test with synthetic fixtures and disposable lab media. Firmware remapping is not physical repair and cannot guarantee reliability.
