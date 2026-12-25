@@ -1,0 +1,3 @@
+# Test plan
+
+Not executed. Unit tests: malformed SMART JSON, missing fields, exit codes, identity collision, temperature and load policy, restart checkpoints, backup unknown, alerts and redaction. Integration tests: mock subprocesses, Windows service lifecycle, SQLite migration, installer rollback, read-only operation allowlist. Hardware tests: disposable HDD, SATA SSD, NVMe, USB bridge, Storage Spaces lab pool; verify unsupported capabilities and no writes. Acceptance: no destructive commands, no tests on degraded production media, no secrets, correct device identity, bounded resource usage, documented recovery and verified backup status. Production blocked until tests pass.

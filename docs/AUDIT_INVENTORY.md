@@ -1,0 +1,9 @@
+# Audit inventory and findings — 2026-12-25
+
+Recursive Git tree inventory (not exhaustive code review): DiskMaster 94 blobs / tree 6bc3ded3be81cc5b7e44edd5d2cf7440f1a73a9d; DiskScan 9 / ebf59e9b3da183ec12f69a06f47ee42e783ce618; smartmontools 204 / 68d00f035d8393084bc434f2ef19c072dba7ca0d; openSeaChest 387 / cfcc0f40bc31b5ca730c79f396a553fb2cf994bc; Scrutiny 650 / 3de3bedc2d3828538082833239ac9e9992bafd1c. Total 1344 blobs. Tree IDs are not commit IDs. No truncated trees.
+
+Submodules: opensea-common 3a7301b72fc4562cc09f5f347e8b13f052067d23 (145 files), opensea-jsonformat e46b4d7a864fd4d6520fb957ee7cd9e45fe4acfd (51), opensea-operations a5e1d1de9de7ac6aa411d71bf5ece91279d78134 (119), opensea-transport 2c5b9ea84f989d3a3eb9565841744abde49da6b6 (175). All four license headers MPL 2.0; additional terms pending. Total inventory 1834 files.
+
+DiskScan LICENSE confirms LGPL 2.1, blob 7ce4be130179199ca37bb1f1606873baf9fe6ebe. Full main script reviewed: fixed 512-byte error skip, guessed capacity on discovery failure, short reads counted as full requested size, idle detection failure selects high throughput, error skips counted as scanned, finite pass despite continuous-scan description. Do not deploy unchanged. DiskMaster models.py UID fallback uses mutable index; duplicate serials can collide. rawio.py fixed 4096 alignment and fallback to buffered reads; verify actual geometry and report caching. smartctl.py collapses timeout, invalid JSON and missing executable to empty dict; distinguish unknown/error from healthy. No raw writes in unattended integration.
+
+Remaining: full source review of all components and submodules, exact dependency lock and advisory scan, runtime tests. No vulnerability-free or production-ready claim. Main unchanged.

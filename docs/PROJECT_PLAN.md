@@ -1,0 +1,3 @@
+# Mazufa Storage AutoMaintenance
+
+Initial planning baseline, 2026-12-25. Windows 11, Python, PySide6, SQLite, Windows background service and PowerShell installer. Finnish and English UI. GPL-3.0 for original code subject to dependency review. Separate from Mazufa HDD Diagnostics & Repair. Goal: unattended read-only monitoring, scheduled diagnostics, health trends and alerts for HDD, SATA SSD and NVMe. Integrate backup status from Swiss Backup where supported. No production readiness claimed. Milestones: source audit and pinned dependencies; mock adapters; Windows inventory; scheduler; GUI; installer; hardware acceptance. No raw writes, erase or firmware changes in automated service.
