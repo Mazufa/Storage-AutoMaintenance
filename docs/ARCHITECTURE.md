@@ -1,0 +1,3 @@
+# Architecture
+
+GUI -> local authenticated IPC -> scheduler/service -> typed read-only adapters -> device inventory and diagnostics. SQLite stores observations, jobs, alerts and capability status. Stable identity uses serial, model, capacity and OS topology; ambiguous identities fail closed. Storage Spaces pool, physical disk and virtual disk are separate entities. Use Windows Storage cmdlets for inventory and reliability counters. Separate processes for third-party tools, pinned versions, timeouts, structured output, no shell interpolation. Scrutiny optional remote dashboard, disabled by default. Backup status adapter reports unknown if no verified API. No credentials in logs or Git. Installer verifies artifacts and supports rollback.
