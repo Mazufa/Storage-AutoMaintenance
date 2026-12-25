@@ -1,0 +1,3 @@
+# Automation
+
+Proposed defaults: SMART polling 5 min, temperature 30 s if supported without waking sleeping drives, short self-test weekly, extended test monthly, HDD read scan monthly only on healthy eligible devices. SSD/NVMe diagnostics capability-driven. One heavy job per device, global concurrency limit, pause for load, heat, backup jobs or degradation. Persist checkpoints and validate device identity after restart. Unknown or deteriorating device: alert and prioritize backup, no intensive scan. Report unsupported metrics as unknown, not zero.
